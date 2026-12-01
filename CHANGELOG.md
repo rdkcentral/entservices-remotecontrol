@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. Dates are displayed in UTC.
 
+<!-- auto-changelog-above -->
+
 #### [1.0.9](https://github.com/rdkcentral/entservices-remotecontrol/compare/1.0.8...1.0.9)
 
 > 1 December 2026
